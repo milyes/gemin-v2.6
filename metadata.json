@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Core 2.6 Pro - Sovereign Kernel Portal",
+  "description": "An official documentation and audit dashboard for the Gemini Core 2.6 Pro cognitive module, featuring real-time integrity verification and expert AI interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
